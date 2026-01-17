@@ -1,0 +1,48 @@
+{
+  "feeds": [
+    {
+      "title": "Hacker News",
+      "url": "https://hnrss.org/frontpage"
+    },
+    {
+      "title": "TechCrunch", 
+      "url": "https://techcrunch.com/feed/"
+    },
+    {
+      "title": "Ars Technica",
+      "url": "https://feeds.arstechnica.com/arstechnica/index"
+    },
+    {
+      "title": "BBC Technology",
+      "url": "http://feeds.bbci.co.uk/news/technology/rss.xml"
+    },
+    {
+      "title": "Golang Blog",
+      "url": "https://go.dev/blog/feed.atom"
+    },
+    {
+      "title": "Reddit Programming",
+      "url": "https://www.reddit.com/r/programming/.rss"
+    },
+    {
+      "title": "Mike Tech",
+      "url": "https://mike.tech/rss.xml"
+    },
+    {
+      "title": "Adventures Nodeland",
+      "url": "https://adventures.nodeland.dev/rss.xml"
+    },
+    {
+      "title": "0xffff.me",
+      "url": "https://me.0xffff.me/rss.xml"
+    },
+    {
+      "title": "Antirez",
+      "url": "https://www.antirez.com/rss"
+    }
+  ],
+  "settings": {
+    "refresh_interval_minutes": 30,
+    "max_items_per_feed": 50
+  }
+}
